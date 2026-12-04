@@ -1,3 +1,18 @@
-// Feature module placeholder for Village Intelligence.
-// Implementation deferred to dedicated Village Intelligence page phase.
-export {};
+export * from './components/AIRecommendationsPanel';
+export * from './components/BuilderAllocationPanel';
+export * from './components/BuilderCard';
+export * from './components/LaboratoryResearchCard';
+export * from './components/ResourcePlanningPanel';
+export * from './components/UpgradeCard';
+export * from './components/UpgradePriorityPanel';
+export * from './components/UpgradeTimeline';
+export * from './components/VillageCanvas';
+export * from './components/VillageLayoutPanel';
+export * from './components/VillagePageHeader';
+export * from './components/VillageResourceSummary';
+export * from './components/VillageTabs';
+export * from './components/VillageTabViews';
+export * from './components/WarAwarenessCard';
+export * from './hooks/useUpgradePlan';
+export * from './hooks/useVillageData';
+export * from './types/village';

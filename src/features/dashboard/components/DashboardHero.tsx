@@ -9,7 +9,7 @@ export function DashboardHero() {
       {/* Fantasy Castle Twilight Backdrop */}
       <div aria-hidden="true" className="absolute inset-0">
         <img
-          src="/images/backgrounds/war-room-castle-bg.webp"
+          src="/images/backgrounds/war-room-castle-bg.png"
           alt=""
           className="h-full w-full object-cover object-top"
         />
@@ -23,7 +23,7 @@ export function DashboardHero() {
         className="pointer-events-none absolute bottom-0 left-0 z-10 hidden md:block xl:left-3"
       >
         <img
-          src="/images/characters/barbarian.webp"
+          src="/images/characters/barbarian.png"
           alt=""
           className="h-[235px] w-auto object-contain object-bottom lg:h-[285px] xl:h-[312px] drop-shadow-[0_12px_28px_rgba(10,4,20,0.85)]"
         />
@@ -35,7 +35,7 @@ export function DashboardHero() {
         className="pointer-events-none absolute bottom-0 right-0 z-10 hidden md:block xl:right-3"
       >
         <img
-          src="/images/characters/archer-queen.webp"
+          src="/images/characters/archer-queen.png"
           alt=""
           className="h-[232px] w-auto object-contain object-bottom lg:h-[280px] xl:h-[308px] drop-shadow-[0_12px_28px_rgba(10,4,20,0.85)]"
         />
@@ -44,7 +44,7 @@ export function DashboardHero() {
       {/* Central Branding & Hero Heading */}
       <div className="relative z-20 mx-auto flex min-h-[250px] max-w-3xl flex-col items-center justify-center px-4 pb-11 pt-16 text-center sm:min-h-[290px] sm:pt-14 lg:min-h-[330px] lg:pb-12 lg:pt-10">
         <img
-          src="/images/icons/clanvyre-emblem.webp"
+          src="/images/icons/clanvyre-emblem.png"
           alt="CLANVYRE royal crest"
           className="mb-1 h-12 w-12 object-contain drop-shadow-[0_4px_14px_rgba(255,194,71,0.55)] sm:h-14 sm:w-14"
         />

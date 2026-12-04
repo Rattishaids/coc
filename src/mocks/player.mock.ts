@@ -12,7 +12,7 @@ export const MOCK_PLAYER_PROFILE: PlayerProfile = {
   townHallLevel: 14,
   trophies: 4920,
   leagueName: 'Titan League I',
-  avatarUrl: '/images/characters/player-avatar.webp',
+  avatarUrl: '/images/characters/player-avatar.png',
   builderCount: 5,
   activeBuilders: 3,
   resources: {

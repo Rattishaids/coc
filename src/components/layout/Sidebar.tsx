@@ -128,7 +128,7 @@ function SidebarContent({
         {!collapsed ? (
           <div className="pointer-events-none relative -mb-1 select-none">
             <img
-              src="/images/icons/shield-decoration.webp"
+              src="/images/icons/shield-decoration.png"
               alt=""
               aria-hidden="true"
               className="w-full max-h-[240px] object-cover object-top opacity-95 [mask-image:linear-gradient(to_bottom,transparent_0%,black_28%,black_100%)]"

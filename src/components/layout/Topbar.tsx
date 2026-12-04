@@ -96,7 +96,7 @@ export function Topbar({ variant = 'bar' }: TopbarProps) {
           title={`Town Hall Level ${profile.townHallLevel}`}
         >
           <img
-            src="/images/buildings/town-hall.webp"
+            src="/images/buildings/town-hall.png"
             alt=""
             className="h-6 w-6 shrink-0 object-contain drop-shadow-[0_2px_4px_rgba(10,4,20,0.75)]"
           />

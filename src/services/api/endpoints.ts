@@ -11,10 +11,14 @@ export const API_ENDPOINTS = {
     analyze: '/api/v1/battle/analyze',
     plans: '/api/v1/battle/plans',
     planById: (id: string) => `/api/v1/battle/plans/${id}`,
+    decision: (id: string) => `/api/v1/battle/recommendations/${id}/decision`,
   },
   village: {
     progression: '/api/v1/village/progression',
     analyze: '/api/v1/village/analyze',
+    intelligence: '/api/v1/village/intelligence',
+    builderAssign: '/api/v1/village/builders/assign',
+    recommendationReview: (id: string) => `/api/v1/village/recommendations/${id}/review`,
   },
   agents: {
     statuses: '/api/v1/agents/statuses',

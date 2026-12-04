@@ -13,7 +13,7 @@ export function BattleFeatureCard() {
 
       <div className="relative z-10 flex items-center gap-4 sm:max-w-[66%] sm:gap-5">
         <img
-          src="/images/icons/crossed-swords.webp"
+          src="/images/icons/crossed-swords.png"
           alt=""
           className="h-16 w-16 shrink-0 object-contain drop-shadow-[0_8px_16px_rgba(10,4,20,0.6)] sm:h-20 sm:w-20"
         />
@@ -37,7 +37,7 @@ export function BattleFeatureCard() {
       </div>
 
       <img
-        src="/images/buildings/battle-base.webp"
+        src="/images/buildings/battle-base.png"
         alt="Enemy battle base isometric view"
         className="pointer-events-none absolute -bottom-1 right-0 z-10 hidden h-[178px] w-[220px] scale-[1.06] object-cover object-center [mask-image:radial-gradient(ellipse_at_60%_56%,black_48%,transparent_94%)] sm:block"
       />

@@ -6,7 +6,11 @@ import { Topbar } from '@/components/layout/Topbar';
 
 export function AppLayout() {
   const location = useLocation();
-  const isDashboard = location.pathname === '/dashboard' || location.pathname === '/';
+  const isFullBleedHero =
+    location.pathname === '/dashboard' ||
+    location.pathname === '/' ||
+    location.pathname === '/battle' ||
+    location.pathname === '/village';
 
   return (
     <div className="relative flex min-h-screen w-full bg-[#190D29] text-[#F8F1FF] overflow-x-hidden">
@@ -16,7 +20,7 @@ export function AppLayout() {
         className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
       >
         <img
-          src="/images/backgrounds/dashboard-atmosphere.webp"
+          src="/images/backgrounds/dashboard-atmosphere.png"
           alt=""
           className="h-full w-full object-cover opacity-20"
         />
@@ -30,9 +34,9 @@ export function AppLayout() {
 
       {/* Main Content Shell */}
       <div className="relative z-10 flex min-w-0 flex-1 flex-col">
-        <Topbar variant={isDashboard ? 'floating' : 'bar'} />
+        <Topbar variant={isFullBleedHero ? 'floating' : 'bar'} />
         <main className="flex-1">
-          {isDashboard ? (
+          {isFullBleedHero ? (
             <motion.div
               key={location.pathname}
               initial={{ opacity: 0, y: 6 }}

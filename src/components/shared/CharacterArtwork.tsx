@@ -9,17 +9,17 @@ const CHARACTER_ASSETS: Record<
   { src: string; alt: string; label: string }
 > = {
   commander: {
-    src: '/images/characters/player-avatar.webp',
+    src: '/images/characters/player-avatar.png',
     alt: 'Sanjay24 Barbarian commander avatar',
     label: 'Clan Commander',
   },
   archerQueen: {
-    src: '/images/characters/archer-queen.webp',
+    src: '/images/characters/archer-queen.png',
     alt: 'Royal Archer Queen character illustration',
     label: 'Archer Queen',
   },
   emblem: {
-    src: '/images/icons/clanvyre-emblem.webp',
+    src: '/images/icons/clanvyre-emblem.png',
     alt: 'CLANVYRE golden shield and crown crest',
     label: 'CLANVYRE Crest',
   },
