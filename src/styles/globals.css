@@ -1,0 +1,92 @@
+@layer base {
+  html,
+  body {
+    background-color: var(--cv-bg-midnight);
+    color: var(--cv-text-primary);
+    font-family: var(--cv-font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--cv-font-display);
+    letter-spacing: 0.015em;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--cv-accent-gold);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--cv-font-display);
+  }
+
+  .font-body {
+    font-family: var(--cv-font-sans);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .cv-surface-royal {
+    background: linear-gradient(165deg, rgba(72, 27, 89, 0.88) 0%, rgba(50, 19, 68, 0.94) 55%, rgba(25, 13, 41, 0.98) 100%);
+    box-shadow: var(--cv-shadow-card);
+  }
+
+  .cv-surface-gold-frame {
+    background: linear-gradient(165deg, rgba(72, 27, 89, 0.92) 0%, rgba(42, 16, 58, 0.96) 100%);
+    border: 1.5px solid rgba(255, 194, 71, 0.45);
+    box-shadow: var(--cv-shadow-card);
+  }
+
+  .cv-btn-gold {
+    background: linear-gradient(180deg, #ffd46b 0%, #ffc247 52%, #ff9e42 100%);
+    color: #190d29;
+    border: 1px solid #ffe49e;
+    box-shadow: var(--cv-shadow-gold);
+  }
+
+  .cv-btn-gold:hover:not(:disabled) {
+    background: linear-gradient(180deg, #ffe08a 0%, #ffca5c 52%, #ffab57 100%);
+  }
+
+  .cv-btn-purple {
+    background: linear-gradient(180deg, #481b59 0%, #321344 100%);
+    color: #f8f1ff;
+    border: 1px solid rgba(184, 50, 212, 0.45);
+    box-shadow: 0 6px 18px -6px rgba(10, 4, 20, 0.7), inset 0 1px 0 rgba(248, 241, 255, 0.12);
+  }
+
+  .cv-btn-purple:hover:not(:disabled) {
+    background: linear-gradient(180deg, #59226e 0%, #3d1753 100%);
+    border-color: rgba(240, 106, 203, 0.65);
+  }
+
+  .cv-btn-active-glow {
+    background: linear-gradient(135deg, #b832d4 0%, #8f22ad 55%, #481b59 100%);
+    color: #f8f1ff;
+    border: 1px solid rgba(240, 106, 203, 0.72);
+    box-shadow: var(--cv-shadow-magenta);
+  }
+
+  .cv-gold-text-shadow {
+    text-shadow: 0 2px 10px rgba(25, 13, 41, 0.85);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

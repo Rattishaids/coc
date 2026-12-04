@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@import "./styles/theme.css";
+@import "./styles/globals.css";
+
+@theme inline {
+  --font-display: 'Lilita One', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --color-midnight: #190d29;
+  --color-royal-purple: #321344;
+  --color-deep-plum: #481b59;
+  --color-electric-magenta: #b832d4;
+  --color-neon-pink: #f06acb;
+  --color-royal-gold: #ffc247;
+  --color-warm-amber: #ff9e42;
+  --color-soft-white: #f8f1ff;
+  --color-status-success: #49b77a;
+  --color-status-critical: #e45c55;
+  --color-status-warning: #e6a84c;
+  --color-tactical-cyan: #43c7d9;
+  --color-tactical-purple: #a78bfa;
+}

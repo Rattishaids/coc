@@ -1,0 +1,58 @@
+:root {
+  /* CLANVYRE Master Palette */
+  --cv-bg-midnight: #190d29;
+  --cv-bg-royal: #321344;
+  --cv-bg-plum: #481b59;
+  --cv-bg-obsidian: #120820;
+
+  --cv-accent-magenta: #b832d4;
+  --cv-accent-pink: #f06acb;
+  --cv-accent-gold: #ffc247;
+  --cv-accent-amber: #ff9e42;
+
+  --cv-text-primary: #f8f1ff;
+  --cv-text-secondary: #d3c0e6;
+  --cv-text-muted: #9f86ba;
+
+  --cv-status-success: #49b77a;
+  --cv-status-critical: #e45c55;
+  --cv-status-warning: #e6a84c;
+  --cv-status-cyan: #43c7d9;
+  --cv-status-purple: #a78bfa;
+
+  /* Typography */
+  --cv-font-display: 'Lilita One', system-ui, sans-serif;
+  --cv-font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  /* Elevation & Radii */
+  --cv-radius-sm: 0.5rem;
+  --cv-radius-md: 0.75rem;
+  --cv-radius-lg: 1rem;
+  --cv-radius-xl: 1.25rem;
+
+  --cv-shadow-card: 0 12px 32px -8px rgba(10, 4, 20, 0.72), inset 0 1px 0 rgba(248, 241, 255, 0.08);
+  --cv-shadow-gold: 0 6px 20px -4px rgba(255, 194, 71, 0.32), inset 0 1px 0 rgba(255, 244, 214, 0.45);
+  --cv-shadow-magenta: 0 0 24px -4px rgba(184, 50, 212, 0.48), inset 0 1px 0 rgba(240, 106, 203, 0.35);
+
+  /* shadcn/ui Semantic Variable Mapping */
+  --background: #190d29;
+  --foreground: #f8f1ff;
+  --card: #321344;
+  --card-foreground: #f8f1ff;
+  --popover: #270f38;
+  --popover-foreground: #f8f1ff;
+  --primary: #ffc247;
+  --primary-foreground: #190d29;
+  --secondary: #481b59;
+  --secondary-foreground: #f8f1ff;
+  --muted: #2a113b;
+  --muted-foreground: #b89fd4;
+  --accent: #b832d4;
+  --accent-foreground: #f8f1ff;
+  --destructive: #e45c55;
+  --destructive-foreground: #f8f1ff;
+  --border: rgba(255, 194, 71, 0.22);
+  --input: rgba(248, 241, 255, 0.14);
+  --ring: #ffc247;
+  --radius: 0.875rem;
+}

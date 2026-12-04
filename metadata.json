@@ -1,0 +1,8 @@
+{
+  "name": "CLANVYRE — The AI War Room",
+  "description": "Scout. Strategize. Conquer. Autonomous team of AI problem-solvers for tactical battle intelligence and village progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

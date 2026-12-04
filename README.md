@@ -1,11 +1,30 @@
-<div align="center">
+# CLANVYRE — The AI War Room
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+**Tagline:** Scout. Strategize. Conquer.  
+**Problem Statement:** PS-AI-03 — Autonomous Team of AI Problem-Solvers.
 
-  <h1>Built with AI Studio</h2>
+## Frontend Foundation Architecture
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+This repository contains the **Foundation Phase** frontend architecture for CLANVYRE:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- **Framework:** React 19, TypeScript, Vite
+- **Styling & UI:** Tailwind CSS v4, shadcn/ui patterns, Radix primitives, Lucide React, Motion
+- **Routing:** React Router DOM (`/` -> `/dashboard`, `/battle`, `/village`, `/agents`, `/raid`, `/history`, `/settings`)
+- **State & Data:** Zustand (`appStore`, `playerStore`, `uiStore`), TanStack Query, Axios (`apiClient`), SSE (`eventService`)
+- **Visualization & Forms Prepared:** React Konva, Recharts, React Hook Form, Zod
+- **Mock Data Isolation:** Development mock records under `src/mocks/` controlled by `VITE_USE_MOCK_DATA`
 
-</div>
+## Running Locally
+
+```bash
+npm install
+npm run dev
+```
+
+## Verification
+
+```bash
+npx --yes tsx --test src/utils/formatters.test.ts src/utils/workflow.test.ts
+npm run lint
+npm run build
+```
