@@ -1,0 +1,71 @@
+import type { RaidSessionData } from '@/features/raid/types/raid';
+
+export const INITIAL_RAID_SESSION: RaidSessionData = {
+  sessionId: 'raid-sess-01',
+  mode: 'Replay Mode',
+  totalDurationSeconds: 180,
+  elapsedSeconds: 84, // 1:24 elapsed, 1:36 remaining (01:24 / 03:00)
+  isPlaying: true,
+  playbackSpeed: '1.0x',
+  isGuidancePaused: false,
+  timeRemainingStr: '1:36',
+  destructionPct: 42,
+  starsCount: 2,
+  troops: [
+    { id: 't-barb', name: 'Barbarian', count: 6, iconUrl: '/images/troops/barbarian.png', type: 'troop' },
+    { id: 't-archer', name: 'Archer', count: 8, iconUrl: '/images/troops/archer.png', type: 'troop' },
+    { id: 't-hog', name: 'Hog Rider', count: 2, iconUrl: '/images/troops/hog-rider.png', type: 'troop' },
+    { id: 't-wiz', name: 'Wizard', count: 3, iconUrl: '/images/troops/wizard.png', type: 'troop' },
+    { id: 't-minion', name: 'Minion', count: 1, iconUrl: '/images/troops/minion.png', type: 'troop' },
+    { id: 's-rage', name: 'Rage Spell', count: 1, iconUrl: '/images/battle/rage-spell.png', type: 'spell' },
+    { id: 's-lightning', name: 'Lightning Spell', count: 2, iconUrl: '/images/battle/lightning-spell.png', type: 'spell' },
+    { id: 's-jump', name: 'Jump Spell', count: 1, iconUrl: '/images/battle/jump-spell.png', type: 'spell' },
+  ],
+  currentGuidance: {
+    agentName: 'Battle Tactician',
+    avatarUrl: '/images/troops/wizard.png',
+    actionBadge: 'Next Action (Now)',
+    actionText: 'Deploy Hog Riders from the South side to take down the Inferno Tower.',
+    strategicReason: 'Isolates core multi-target defense and secures pathing for the Queen.',
+    tags: ['High Value', 'Maintains Funnel', 'Increases 3★ Chance'],
+    successProbability: '92%',
+  },
+  phases: [
+    { id: 1, name: '1 Funnel Creation', timeWindow: '00:00 - 00:36', status: 'Completed' },
+    { id: 2, name: '2 Main Attack (Current)', timeWindow: '00:36 - 02:00', status: 'Current' },
+    { id: 3, name: '3 Spell Support', timeWindow: '02:00 - 02:36', status: 'Upcoming' },
+    { id: 4, name: '4 Cleanup', timeWindow: '02:36 - 03:00', status: 'Upcoming' },
+  ],
+  liveUpdates: [
+    {
+      id: 'up-1',
+      agentName: 'Scout Agent',
+      avatarUrl: '/images/troops/wizard.png',
+      summary: 'Core defenses active: Inferno + X-Bow.',
+      timestamp: '1:20',
+    },
+    {
+      id: 'up-2',
+      agentName: 'Battle Tactician',
+      avatarUrl: '/images/troops/archer.png',
+      summary: 'Hog Riders will create strong pathing.',
+      timestamp: '1:22',
+    },
+    {
+      id: 'up-3',
+      agentName: 'Critic Agent',
+      avatarUrl: '/images/troops/minion.png',
+      summary: 'Low risk. Keep Rage for core engagement.',
+      timestamp: '1:24',
+    },
+  ],
+  history: [
+    { id: 'h-1', timestamp: '01:12', instruction: 'Deploy Rage Spell for core push.', status: 'Executed' },
+    { id: 'h-2', timestamp: '00:48', instruction: 'Send Bowlers behind the Queen.', status: 'Executed' },
+    { id: 'h-3', timestamp: '00:36', instruction: 'Create funnel from South side.', status: 'Executed' },
+    { id: 'h-4', timestamp: '00:20', instruction: 'Start with Queen Charge.', status: 'Executed' },
+  ],
+  mapImageUrl: '/images/battle/enemy-base-map.png',
+  referenceWidth: 612,
+  referenceHeight: 325,
+};

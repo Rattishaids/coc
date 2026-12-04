@@ -10,7 +10,11 @@ export function AppLayout() {
     location.pathname === '/dashboard' ||
     location.pathname === '/' ||
     location.pathname === '/battle' ||
-    location.pathname === '/village';
+    location.pathname === '/village' ||
+    location.pathname === '/agents' ||
+    location.pathname === '/raid' ||
+    location.pathname === '/history' ||
+    location.pathname === '/settings';
 
   return (
     <div className="relative flex min-h-screen w-full bg-[#190D29] text-[#F8F1FF] overflow-x-hidden">

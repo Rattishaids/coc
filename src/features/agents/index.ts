@@ -1,3 +1,19 @@
-// Feature module placeholder for Agent Collaboration.
-// Implementation deferred to dedicated Agent Collaboration page phase.
-export {};
+export { AgentPageHeader } from '@/features/agents/components/AgentPageHeader';
+export { AgentNavigationTabs } from '@/features/agents/components/AgentNavigationTabs';
+export { AgentCommandCenter } from '@/features/agents/components/AgentCommandCenter';
+export { AgentCard } from '@/features/agents/components/AgentCard';
+export { CollaborationWorkflow } from '@/features/agents/components/CollaborationWorkflow';
+export { WorkflowNode } from '@/features/agents/components/WorkflowNode';
+export { LiveActivityTimeline } from '@/features/agents/components/LiveActivityTimeline';
+export { AgentDiscussionPanel } from '@/features/agents/components/AgentDiscussionPanel';
+export { AgentDiscussionItem } from '@/features/agents/components/AgentDiscussionItem';
+export { DecisionVerification } from '@/features/agents/components/DecisionVerification';
+export { ConfidenceRing } from '@/features/agents/components/ConfidenceRing';
+export { FinalRecommendation } from '@/features/agents/components/FinalRecommendation';
+export { HumanApprovalPanel } from '@/features/agents/components/HumanApprovalPanel';
+export { AgentLogsPanel } from '@/features/agents/components/AgentLogsPanel';
+export { DecisionFlowPanel } from '@/features/agents/components/DecisionFlowPanel';
+export { PastRunsPanel } from '@/features/agents/components/PastRunsPanel';
+export { useAgents } from '@/features/agents/hooks/useAgents';
+export { useAgentEvents } from '@/features/agents/hooks/useAgentEvents';
+export { useAgentWorkflow } from '@/features/agents/hooks/useAgentWorkflow';

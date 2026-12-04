@@ -22,6 +22,8 @@ export const API_ENDPOINTS = {
   },
   agents: {
     statuses: '/api/v1/agents/statuses',
+    collaboration: '/api/v1/agents/collaboration',
+    humanDecision: (runId: string) => `/api/v1/agents/collaboration/${runId}/decision`,
     eventsStream: '/api/v1/agents/events',
   },
   raid: {
